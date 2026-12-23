@@ -33,9 +33,9 @@ function check(field: Field) {
   errors[field.name] = validate(field, values)
 }
 
-/** After an error shows, recheck as the visitor fixes it. */
-function onInput(field: Field) {
-  if (errors[field.name]) check(field)
+/** Recheck fields that show an error. Fixing one field can fix another, like date and time. */
+function onInput() {
+  props.fields.filter((field) => errors[field.name]).forEach(check)
 }
 
 function inputType(field: Field) {
@@ -111,7 +111,7 @@ async function startOver() {
           :required="field.required"
           :aria-invalid="!!errors[field.name]"
           :aria-describedby="describedBy(field)"
-          @change="onInput(field)"
+          @change="onInput"
         >
           <option value="">{{ t({ en: 'Choose one', es: 'Elige una opción' }) }}</option>
           <option v-for="option in field.options" :key="option.value" :value="option.value">
@@ -127,7 +127,7 @@ async function startOver() {
           rows="4"
           :aria-invalid="!!errors[field.name]"
           :aria-describedby="describedBy(field)"
-          @input="onInput(field)"
+          @input="onInput"
         ></textarea>
         <input
           v-else
@@ -141,7 +141,7 @@ async function startOver() {
           :required="field.required"
           :aria-invalid="!!errors[field.name]"
           :aria-describedby="describedBy(field)"
-          @input="onInput(field)"
+          @input="onInput"
         />
         <p v-if="errors[field.name]" :id="`${fieldId(field)}-error`" class="df-error">
           {{ t(errors[field.name]!) }}
