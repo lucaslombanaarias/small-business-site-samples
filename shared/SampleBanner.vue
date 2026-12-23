@@ -16,9 +16,11 @@ const base = import.meta.env.BASE_URL
 .sample-banner {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 0.15rem 1.25rem;
-  padding: 0.5rem 1rem;
+  gap: 0 1.25rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
   background: var(--banner-bg, #111);
   color: var(--banner-fg, #fff);
   font-size: 0.875rem;
@@ -29,6 +31,9 @@ strong {
   font-weight: 600;
 }
 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   color: inherit;
   text-underline-offset: 0.2em;
 }

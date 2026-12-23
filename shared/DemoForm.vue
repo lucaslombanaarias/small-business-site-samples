@@ -196,9 +196,6 @@ async function startOver() {
 .df-field textarea {
   resize: vertical;
 }
-.df-field.df-half :is(input, select) {
-  margin-top: auto;
-}
 .df-invalid :is(input, select, textarea) {
   border-color: var(--df-error, #b3261e);
   box-shadow: inset 0 0 0 1px var(--df-error, #b3261e);
