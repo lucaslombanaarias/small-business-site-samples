@@ -36,6 +36,8 @@ a {
   min-height: 2.75rem;
   color: inherit;
   text-underline-offset: 0.2em;
+  padding-inline: 0.6rem;
+  margin-inline: -0.6rem;
 }
 a:focus-visible {
   outline-color: currentColor;
