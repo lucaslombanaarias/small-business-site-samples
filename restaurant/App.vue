@@ -7,7 +7,7 @@ import { useSeo } from '../shared/seo'
 import Mazorca from './Mazorca.vue'
 import MenuCard from './MenuCard.vue'
 import StreetMap from './StreetMap.vue'
-import { address, email, fields, hero, masa, nav, phone, photoAlt, reserve, seo, ui, visit } from './content'
+import { address, email, fields, hero, masa, nav, phone, photoAlt, reserve, seo, stockNote, ui, visit } from './content'
 import { hoursText, week, weekOrder } from './hours'
 import comalSmall from './photos/comal-640.avif'
 import comalLarge from './photos/comal-1280.avif'
@@ -114,6 +114,7 @@ const todayIndex = new Date().getDay()
       <p>
         <a href="#menu">{{ t(nav[0].label) }}</a>
       </p>
+      <p class="stock-note">{{ t(stockNote) }}</p>
     </div>
   </footer>
 </template>

@@ -15,7 +15,7 @@ Every photo is free stock whose license allows commercial use. The photos do not
 | Fraunces | https://github.com/undercasetype/Fraunces | [SIL Open Font License 1.1](https://openfontlicense.org/) |
 | Figtree | https://github.com/erikdkennedy/figtree | [SIL Open Font License 1.1](https://openfontlicense.org/) |
 
-The corn, papel picado and street sketch were drawn for this site.
+The corn, papel picado pattern (`restaurant/papel.svg`), street sketch and icon were drawn for this site.
 
 ## Tallow & Tine (barber)
 
@@ -23,8 +23,7 @@ All photos were converted to black and white, cropped and resized.
 
 | File | Photographer | Photo page | License |
 | --- | --- | --- | --- |
-| `barber/img/hero-*.avif` | juan saav | https://unsplash.com/photos/Vy5tDGTfZe8 | [Unsplash License](https://unsplash.com/license) |
-| `barber/img/fade-*.avif` | Tá Focando | https://unsplash.com/photos/YDOc9F6HUFA | [Unsplash License](https://unsplash.com/license) |
+| `barber/img/hero-*.avif` | Tá Focando | https://unsplash.com/photos/YDOc9F6HUFA | [Unsplash License](https://unsplash.com/license) |
 | `barber/img/chair-*.avif` | Caio Coelho | https://unsplash.com/photos/OOKPHqAICKA | [Unsplash License](https://unsplash.com/license) |
 | `barber/img/shears-*.avif` | dwi rina | https://unsplash.com/photos/sjjvyTFsnW8 | [Unsplash License](https://unsplash.com/license) |
 | `barber/img/comb-*.avif` | Peter Vimalis | https://unsplash.com/photos/CMt1rgM5Y0I | [Unsplash License](https://unsplash.com/license) |
@@ -37,7 +36,7 @@ All photos were converted to black and white, cropped and resized.
 | Anton | https://fontsource.org/fonts/anton | [SIL Open Font License 1.1](https://openfontlicense.org) |
 | Space Grotesk | https://fontsource.org/fonts/space-grotesk | [SIL Open Font License 1.1](https://openfontlicense.org) |
 
-The clipper, shears and comb drawings were made for this site.
+The clipper, shears and comb drawings and the icon were made for this site.
 
 ## Marlbrook Yard Co. (landscaper)
 
@@ -65,7 +64,7 @@ The plant and tool drawings, the map and the icon were drawn for this site.
 
 ## Landing page
 
-The pictures are screenshots of the three samples above.
+The pictures in `landing/previews/` and `public/og/` are screenshots of these sites. The icon was drawn for this page.
 
 | Font | Source | License |
 | --- | --- | --- |

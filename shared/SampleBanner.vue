@@ -8,7 +8,7 @@ const base = import.meta.env.BASE_URL
 <template>
   <aside class="sample-banner" :aria-label="t({ en: 'About this sample', es: 'Sobre esta muestra' })">
     <strong>{{ t({ en: 'Sample site by Lucas Lombana', es: 'Sitio de muestra de Lucas Lombana' }) }}</strong>
-    <a v-if="!home" :href="base">{{ t({ en: 'See all samples', es: 'Ver todas las muestras' }) }}</a>
+    <a v-if="!home" :href="base">{{ t({ en: 'See all samples', es: 'Ver todas' }) }}</a>
   </aside>
 </template>
 
@@ -20,7 +20,7 @@ const base = import.meta.env.BASE_URL
   justify-content: center;
   gap: 0 1.25rem;
   min-height: 2.75rem;
-  padding: 0 1rem;
+  padding: 0.25rem 1rem;
   background: var(--banner-bg, #111);
   color: var(--banner-fg, #fff);
   font-size: 0.875rem;
@@ -36,5 +36,9 @@ a {
   min-height: 2.75rem;
   color: inherit;
   text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline-color: currentColor;
+  outline-offset: -5px;
 }
 </style>

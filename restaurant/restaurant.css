@@ -473,3 +473,8 @@ h1 span {
   font-weight: 700;
   text-underline-offset: 0.25em;
 }
+
+.site-footer .stock-note {
+  flex: 0 0 100%;
+  margin-top: 0.75rem;
+}

@@ -39,8 +39,8 @@ const current = computed(() => months[thisMonth]!)
 <template>
   <a class="skip-link" href="#main">{{ t(ui.skip) }}</a>
   <SampleBanner />
-  <header class="wrap top">
-    <a class="brand" href="#main">{{ business.name }}</a>
+  <header id="top" class="wrap top">
+    <a class="brand" href="#top">{{ business.name }}</a>
     <nav :aria-label="t(ui.navLabel)">
       <a v-for="item in nav" :key="item.href" :href="item.href">{{ t(item.label) }}</a>
     </nav>

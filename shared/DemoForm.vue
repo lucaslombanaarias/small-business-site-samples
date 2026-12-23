@@ -193,6 +193,9 @@ async function startOver() {
   color: var(--df-fg, #111);
   font: inherit;
 }
+.df-field :is(input, select) {
+  height: 3rem;
+}
 .df-field textarea {
   resize: vertical;
 }

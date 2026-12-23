@@ -24,7 +24,7 @@ import {
   shop,
   ui,
 } from './content'
-import { srcset } from './images'
+import { src, srcset } from './images'
 
 useSeo(seo)
 
@@ -37,10 +37,10 @@ const tools = { odell: 'clipper', marisol: 'shears', teo: 'comb' } as const
 
   <header id="top" class="top">
     <a class="brand" href="#top" :aria-label="t(ui.home)">{{ shop.name }}</a>
-    <LangToggle />
     <nav :aria-label="t(ui.nav)">
       <a v-for="link in nav" :key="link.href" :href="link.href">{{ t(link.label) }}</a>
     </nav>
+    <LangToggle />
   </header>
 
   <main id="main" tabindex="-1">
@@ -54,6 +54,7 @@ const tools = { odell: 'clipper', marisol: 'shears', teo: 'comb' } as const
       </div>
       <img
         class="hero-photo"
+        :src="src('hero')"
         :srcset="srcset('hero')"
         sizes="(min-width: 900px) 36vw, 82vw"
         width="1100"

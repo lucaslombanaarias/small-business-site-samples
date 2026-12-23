@@ -49,8 +49,8 @@ export const hero = {
   book: { en: 'Ask for a time', es: 'Pide tu cita' },
   call: { en: `Call ${shop.phone}`, es: `Llama al ${shop.phone}` },
   alt: {
-    en: 'Clippers cleaning up the neckline of a haircut, seen from behind',
-    es: 'Una máquina perfila la nuca de un corte, visto desde atrás',
+    en: 'Clippers blending a short fade above the ear, seen from behind',
+    es: 'Una máquina difumina un degradado corto sobre la oreja, visto desde atrás',
   },
 }
 
@@ -69,7 +69,7 @@ export const prices = {
     es: 'Lo que ves es lo que pagas, con cualquiera de los barberos. Efectivo o tarjeta.',
   },
   minutes: { en: 'min', es: 'min' },
-  smallTitle: { en: 'Quick stops', es: 'Rápidos' },
+  smallTitle: { en: 'Quick stops', es: 'Servicios rápidos' },
 }
 
 export const services: Service[] = [
@@ -115,7 +115,7 @@ export const services: Service[] = [
   },
   {
     id: 'kids',
-    name: { en: 'Kids’ cut', es: 'Corte de niño' },
+    name: { en: 'Kids’ cut', es: 'Corte infantil' },
     about: {
       en: 'Age 12 and under. Booster seat ready, and breaks are fine.',
       es: 'Hasta los 12 años. Tenemos asiento elevado y paramos las veces que haga falta.',
@@ -216,7 +216,7 @@ export const barbers: Barber[] = [
 ]
 
 export const gallery = {
-  title: { en: 'At the chair', es: 'En la silla' },
+  title: { en: 'In the chair', es: 'En la silla' },
   region: { en: 'Photo gallery, scrolls sideways', es: 'Galería de fotos, se desliza hacia los lados' },
   note: {
     en: 'Stock photos, here and at the top of the page, used for this sample. They don’t show a real Tallow & Tine shop, barber or customer.',
@@ -225,15 +225,6 @@ export const gallery = {
 }
 
 export const photos: { file: string; w: number; h: number; alt: Text }[] = [
-  {
-    file: 'fade',
-    w: 900,
-    h: 1200,
-    alt: {
-      en: 'Clippers blending a short fade above the ear, seen from behind',
-      es: 'Una máquina difumina un degradado corto sobre la oreja, visto desde atrás',
-    },
-  },
   {
     file: 'chair',
     w: 900,
@@ -327,10 +318,10 @@ export const booking = {
   date: { en: 'Date', es: 'Fecha' },
   dateHint: { en: 'Tuesday to Saturday', es: 'De martes a sábado' },
   time: { en: 'Preferred time', es: 'Hora preferida' },
-  timeHint: { en: 'Saturdays from 9 to 4', es: 'Los sábados, de 9 a 4' },
+  timeHint: { en: 'Tue to Fri 10 to 6, Sat 9 to 4', es: 'Mar a vie de 10 a 6, sáb de 9 a 4' },
   closed: {
     en: 'We’re closed Sundays and Mondays. Pick a day from Tuesday to Saturday.',
-    es: 'Cerramos domingos y lunes. Elige un día de martes a sábado.',
+    es: 'Cerramos los domingos y lunes. Elige un día de martes a sábado.',
   },
   notIn: (barber: Barber): Text => ({
     en: `${barber.name} is off that day. ${barber.name} works ${barber.when.en}. Change the date or the barber.`,

@@ -34,7 +34,7 @@ export const business = {
   phone: '(217) 555-0163',
   phoneHref: 'tel:+12175550163',
   email: 'hello@marlbrook.example.com',
-  street: '418 Cobblefern Lane, Marlbrook',
+  street: '27 Cobblefern Lane, Marlbrook',
 }
 
 export const seo = {
@@ -44,7 +44,7 @@ export const seo = {
   },
   description: {
     en: 'Lawn care, pruning, planting, patios, stone walls and leaf cleanup in Marlbrook and seven nearby towns. See starting prices and what your yard needs each month.',
-    es: 'Césped, poda, siembra, patios, muros de piedra y recolección de hojas en Marlbrook y siete pueblos cercanos. Mira precios y qué necesita tu jardín cada mes.',
+    es: 'Césped, poda, siembra, patios, muros de piedra y recolección de hojas en Marlbrook y siete pueblos cercanos. Consulta los precios y qué necesita tu jardín cada mes.',
   },
 }
 
@@ -69,7 +69,7 @@ export const intro = {
   title: { en: 'What your yard needs, and when to do it', es: 'Lo que tu jardín necesita, y cuándo hacerlo' },
   lead: {
     en: 'We mow, prune, plant and build with stone in Marlbrook and seven towns around it. Most jobs have a right month. Start there.',
-    es: 'Cortamos el césped, podamos, sembramos y construimos con piedra en Marlbrook y siete pueblos vecinos. Casi todo trabajo tiene su mes. Empieza por ahí.',
+    es: 'Cortamos el césped, podamos, sembramos y construimos con piedra en Marlbrook y siete pueblos vecinos. Casi cada trabajo tiene su mes. Empieza por ahí.',
   },
   quote: { en: 'Request a quote', es: 'Pide una cotización' },
   calendar: { en: 'See the full calendar', es: 'Ver el calendario completo' },
@@ -136,18 +136,18 @@ export const services: Service[] = [
       es: 'Los arbustos de verano se podan al final del invierno. Los setos, después de su primer brote. Los que florecen en primavera esperan a que caiga la flor.',
     },
     includes: [
-      { en: 'Shaping by hand or power shears', es: 'Forma con tijera manual o eléctrica' },
+      { en: 'Shaping by hand or power shears', es: 'Recorte con tijera de mano o cortasetos' },
       { en: 'Dead and crossing branches out', es: 'Retiro de ramas secas o cruzadas' },
       { en: 'Cuttings hauled away', es: 'Nos llevamos los restos' },
     ],
     season: { en: 'February, March, June and July', es: 'Febrero, marzo, junio y julio' },
     visit: { en: '2 to 5 hours', es: 'De 2 a 5 horas' },
     price: { en: '$180', es: '$180' },
-    months: [1, 2, 2, 0, 0, 2, 2, 1, 0, 0, 0, 1],
+    months: [1, 2, 2, 0, 1, 2, 2, 0, 0, 0, 0, 1],
   },
   {
     id: 'planting',
-    name: { en: 'Planting beds and borders', es: 'Canteros y borduras' },
+    name: { en: 'Planting beds and borders', es: 'Canteros y bordes' },
     short: { en: 'Planting', es: 'Siembra' },
     about: {
       en: 'We match plants to the light and soil you have, then set them at their full-grown spacing. A new bed looks sparse for its first year.',
@@ -187,7 +187,7 @@ export const services: Service[] = [
     short: { en: 'Stone walls', es: 'Muros de piedra' },
     about: {
       en: 'Stacked walls up to three feet high, to hold a slope or raise a bed. Built without mortar, so water can pass through.',
-      es: 'Muros de piedra apilada de hasta 3 pies (90 cm) para sostener una pendiente o elevar un cantero. Van sin mortero, así el agua pasa.',
+      es: 'Muros de piedra apilada de hasta 3 pies (90 cm) para sostener una pendiente o elevar un cantero. Van sin mortero para que pase el agua.',
     },
     includes: [
       { en: 'Footing trench and gravel', es: 'Zanja de base con grava' },
@@ -226,7 +226,7 @@ export const lawnPhoto: Photo = {
   height: 704,
   alt: {
     en: 'Long mown lawn running between dark planting beds and clipped evergreen hedges',
-    es: 'Césped largo y recién cortado entre canteros oscuros y setos recortados',
+    es: 'Césped largo y recién cortado entre canteros oscuros y setos perennes recortados',
   },
 }
 
@@ -239,7 +239,7 @@ export const calendarHead = {
   inYard: { en: 'in the yard', es: 'en el jardín' },
   pick: { en: 'Choose a month', es: 'Elige un mes' },
   yours: { en: 'Do it yourself', es: 'Hazlo tú' },
-  ours: { en: 'Best time to book', es: 'Buen momento para' },
+  ours: { en: 'Best month for', es: 'Buen mes para' },
   alsoOurs: { en: 'Also possible', es: 'También se puede' },
   tableLabel: { en: 'Best months for each job', es: 'Mejores meses para cada trabajo' },
   job: { en: 'Job', es: 'Trabajo' },
@@ -262,7 +262,7 @@ export const months: { name: Text; short: Text; tip: Text }[] = [
     short: { en: 'Feb', es: 'Feb' },
     tip: {
       en: 'Cut ornamental grasses down to a few inches before new blades show. Have the mower blade sharpened.',
-      es: 'Corta los pastos ornamentales casi al ras antes de que salgan los brotes. Manda a afilar la cuchilla de la podadora.',
+      es: 'Corta los pastos ornamentales a unos 10 cm del suelo antes de que salgan los brotes. Manda a afilar la cuchilla de la podadora.',
     },
   },
   {
@@ -342,20 +342,20 @@ export const months: { name: Text; short: Text; tip: Text }[] = [
     short: { en: 'Dec', es: 'Dic' },
     tip: {
       en: 'Brush heavy snow off evergreens with an upward sweep. Leave seed heads standing for the birds.',
-      es: 'Quita la nieve pesada de los arbustos con una escoba, de abajo hacia arriba. Deja las flores secas con semilla para los pájaros.',
+      es: 'Quita la nieve pesada de los arbustos perennes con una escoba, de abajo hacia arriba. Deja las flores secas con semilla para los pájaros.',
     },
   },
 ]
 
 export const galleryHead = {
-  title: { en: 'Project gallery', es: 'Galería de proyectos' },
+  title: { en: 'Project ideas', es: 'Ideas para tu proyecto' },
   text: {
     en: 'Paths, walls, hedges and beds to compare with your own yard. Tell us which one is closest to what you want.',
     es: 'Senderos, muros, setos y canteros para comparar con tu jardín. Dinos cuál se parece más a lo que quieres.',
   },
   note: {
-    en: 'These are stock photos used for this sample site. They do not show work by Marlbrook Yard Co.',
-    es: 'Son fotos de archivo usadas en este sitio de muestra. No son trabajos de Marlbrook Yard Co.',
+    en: 'All photos on this page are stock, used for this sample site. They do not show work by Marlbrook Yard Co.',
+    es: 'Todas las fotos de esta página son de archivo, usadas para esta muestra. No son trabajos de Marlbrook Yard Co.',
   },
 }
 
@@ -369,10 +369,10 @@ export const gallery: { id: string; photo: Photo; caption: Text }[] = [
       height: 746,
       alt: {
         en: 'Straight gravel path between flower borders, leading to a red door in a garden wall',
-        es: 'Sendero recto de grava entre borduras de flores que lleva a una puerta roja en un muro',
+        es: 'Sendero recto de grava entre canteros de flores que lleva a una puerta roja en un muro',
       },
     },
-    caption: { en: 'Gravel path with deep flower borders', es: 'Sendero de grava con borduras anchas de flores' },
+    caption: { en: 'Gravel path with deep flower borders', es: 'Sendero de grava entre canteros anchos de flores' },
   },
   {
     id: 'brick-path',
@@ -470,7 +470,7 @@ export const gallery: { id: string; photo: Photo; caption: Text }[] = [
         es: 'Rastrillo rojo sobre un montón de hojas amarillas y cafés',
       },
     },
-    caption: { en: 'Raked leaves, ready to haul', es: 'Hojas rastrilladas, listas para llevar' },
+    caption: { en: 'Raked leaves, ready to haul', es: 'Hojas rastrilladas, listas para retirar' },
   },
 ]
 
@@ -598,12 +598,12 @@ export const quoteFields: Field[] = [
 ]
 
 export const footer = {
-  visit: { en: 'Shop and office', es: 'Base y oficina' },
+  visit: { en: 'Shop and office', es: 'Taller y oficina' },
   contact: { en: 'Contact', es: 'Contacto' },
   hours: { en: 'Hours', es: 'Horario' },
   hoursLines: [
     { en: 'Monday to Friday, 7 am to 5 pm', es: 'Lunes a viernes, de 7 a. m. a 5 p. m.' },
-    { en: 'Saturday, phone only, 8 am to noon', es: 'Sábado, solo por teléfono, de 8 a. m. a 12 p. m.' },
+    { en: 'Saturday, phone only, 8 am to noon', es: 'Sábado, solo por teléfono, de 8 a. m. al mediodía' },
   ] as Text[],
   invented: {
     en: 'Marlbrook Yard Co., its towns, prices and contact details are invented for this sample.',

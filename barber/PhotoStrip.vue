@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import { t } from '../shared/i18n'
 import { gallery, photos, ui } from './content'
-import { srcset } from './images'
+import { src, srcset } from './images'
 
 const strip = ref<HTMLElement>()
 const atStart = ref(true)
@@ -39,6 +39,7 @@ function move(direction: 1 | -1) {
     <img
       v-for="photo in photos"
       :key="photo.file"
+      :src="src(photo.file)"
       :srcset="srcset(photo.file)"
       sizes="(min-width: 900px) 30rem, 70vw"
       :width="photo.w"

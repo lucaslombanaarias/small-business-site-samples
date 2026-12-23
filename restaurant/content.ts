@@ -118,7 +118,7 @@ export const menu: MenuSection[] = [
         price: '$12',
         veg: true,
         about: {
-          en: 'Oaxaca cheese and huitlacoche, the dark, earthy mushroom that grows on corn.',
+          en: 'Oaxaca cheese and huitlacoche, the dark, earthy corn fungus.',
           es: 'Con quesillo y huitlacoche guisado con cebolla y epazote.',
         },
       },
@@ -342,7 +342,7 @@ export const photoAlt = {
 } satisfies Record<string, Text>
 
 export const masa = {
-  title: { en: 'The masa takes two days', es: 'La masa lleva dos días' },
+  title: { en: 'The masa starts the night before', es: 'La masa empieza la noche anterior' },
   steps: [
     {
       en: 'In the evening we simmer dried corn with water and cal (food-grade lime), then leave it to soak overnight. That is nixtamal.',
@@ -358,6 +358,11 @@ export const masa = {
     },
   ],
 } satisfies { title: Text; steps: Text[] }
+
+export const stockNote: Text = {
+  en: 'Stock photos used for this sample. They don’t show food by Mesa Mazorca. The restaurant, its address and its prices are invented.',
+  es: 'Fotos de archivo usadas en esta muestra. No son platillos de Mesa Mazorca. El restaurante, su dirección y sus precios son inventados.',
+}
 
 export const visit = {
   title: { en: 'Hours and address', es: 'Horario y dirección' },

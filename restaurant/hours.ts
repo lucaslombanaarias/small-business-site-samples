@@ -79,8 +79,8 @@ export const checkTime: Field['check'] = (value, all) => {
   const now = new Date()
   if (all.date === today() && time <= now.getHours() * 60 + now.getMinutes()) {
     return {
-      en: 'That time has already passed today. Pick a later one.',
-      es: 'Esa hora ya pasó hoy. Elige una más tarde.',
+      en: 'That time has already passed today. Pick a later one, or another day.',
+      es: 'Esa hora ya pasó hoy. Elige una más tarde u otro día.',
     }
   }
   return null

@@ -22,10 +22,11 @@ export interface Field {
   check?: (value: string, all: Record<string, string>) => Text | null
 }
 
-export function today(): string {
+/** Local date as YYYY-MM-DD, moved ahead by whole years if asked. */
+export function today(yearsAhead = 0): string {
   const now = new Date()
   const pad = (n: number) => String(n).padStart(2, '0')
-  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`
+  return `${now.getFullYear() + yearsAhead}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`
 }
 
 export function validate(field: Field, all: Record<string, string>): Text | null {
@@ -45,24 +46,27 @@ export function validate(field: Field, all: Record<string, string>): Text | null
   }
   if (field.type === 'tel') {
     const digits = value.replace(/\D/g, '')
-    if (digits.length < 10 || digits.length > 15) {
+    if (/[^\d\s().+-]/.test(value) || digits.length < 10 || digits.length > 15) {
       return {
         en: 'Enter a phone number with area code, like 217-555-0100.',
         es: 'Escribe un teléfono con código de área, como 217-555-0100.',
       }
     }
   }
-  if (field.type === 'zip' && !/^\d{5}$/.test(value)) {
+  if (field.type === 'zip' && !/^\d{5}(-\d{4})?$/.test(value)) {
     return { en: 'Enter a 5-digit ZIP code.', es: 'Escribe un código postal de 5 dígitos.' }
   }
   if (field.type === 'date' && value < today()) {
     return { en: 'Choose today or a later date.', es: 'Elige hoy o una fecha posterior.' }
   }
+  if (field.type === 'date' && value > today(1)) {
+    return { en: 'Choose a date within the next year.', es: 'Elige una fecha dentro del próximo año.' }
+  }
   if (field.type === 'number') {
     const n = Number(value)
     const min = field.min ?? 1
     const max = field.max ?? 999
-    if (!Number.isInteger(n) || n < min || n > max) {
+    if (!/^\d+$/.test(value) || n < min || n > max) {
       return {
         en: `Enter a whole number from ${min} to ${max}.`,
         es: `Escribe un número entero del ${min} al ${max}.`,

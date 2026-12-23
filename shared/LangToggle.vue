@@ -47,6 +47,9 @@ button[aria-pressed='true'] {
   color: var(--toggle-on-fg, #fff);
 }
 button:focus-visible {
-  outline-offset: -4px;
+  outline-offset: -5px;
+}
+button[aria-pressed='true']:focus-visible {
+  outline-color: currentColor;
 }
 </style>
