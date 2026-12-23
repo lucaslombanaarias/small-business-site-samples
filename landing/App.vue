@@ -3,6 +3,12 @@ import LangToggle from '../shared/LangToggle.vue'
 import SampleBanner from '../shared/SampleBanner.vue'
 import { t, type Text } from '../shared/i18n'
 import { useSeo } from '../shared/seo'
+import barberLarge from './previews/barber-960.avif'
+import barberSmall from './previews/barber-480.avif'
+import landscaperLarge from './previews/landscaper-960.avif'
+import landscaperSmall from './previews/landscaper-480.avif'
+import restaurantLarge from './previews/restaurant-960.avif'
+import restaurantSmall from './previews/restaurant-480.avif'
 
 const base = import.meta.env.BASE_URL
 
@@ -17,7 +23,7 @@ useSeo({
   },
 })
 
-const samples: { path: string; name: string; about: Text; go: Text; bg: string; fg: string }[] = [
+const samples: { path: string; name: string; about: Text; go: Text; bg: string; fg: string; small: string; large: string }[] = [
   {
     path: 'restaurant/',
     name: 'Mesa Mazorca',
@@ -26,8 +32,10 @@ const samples: { path: string; name: string; about: Text; go: Text; bg: string; 
       es: 'Un restaurante con el menú como protagonista: precios, horarios, cómo llegar y solicitud de reservación.',
     },
     go: { en: 'Open the restaurant site', es: 'Abrir el sitio del restaurante' },
-    bg: '#f4b41a',
-    fg: '#2b0f08',
+    bg: '#9c170b',
+    fg: '#fff3d6',
+    small: restaurantSmall,
+    large: restaurantLarge,
   },
   {
     path: 'barber/',
@@ -39,6 +47,8 @@ const samples: { path: string; name: string; about: Text; go: Text; bg: string; 
     go: { en: 'Open the barber site', es: 'Abrir el sitio de la barbería' },
     bg: '#1f3df5',
     fg: '#ffffff',
+    small: barberSmall,
+    large: barberLarge,
   },
   {
     path: 'landscaper/',
@@ -50,6 +60,8 @@ const samples: { path: string; name: string; about: Text; go: Text; bg: string; 
     go: { en: 'Open the landscaper site', es: 'Abrir el sitio de jardinería' },
     bg: '#34492c',
     fg: '#f3f1e9',
+    small: landscaperSmall,
+    large: landscaperLarge,
   },
 ]
 </script>
@@ -74,13 +86,22 @@ const samples: { path: string; name: string; about: Text; go: Text; bg: string; 
       </p>
     </div>
     <ul class="samples">
-      <li v-for="sample in samples" :key="sample.path" class="sample" :style="{ '--bg': sample.bg, '--fg': sample.fg }">
+      <li v-for="(sample, index) in samples" :key="sample.path" class="sample" :style="{ '--bg': sample.bg, '--fg': sample.fg }">
         <a class="wrap" :href="base + sample.path">
           <div>
             <h2>{{ sample.name }}</h2>
             <p>{{ t(sample.about) }}</p>
             <p class="go">{{ t(sample.go) }}</p>
           </div>
+          <img
+            :src="sample.large"
+            :srcset="`${sample.small} 480w, ${sample.large} 960w`"
+            sizes="(min-width: 800px) 42rem, calc(100vw - 2.5rem)"
+            width="960"
+            height="600"
+            :loading="index === 0 ? 'eager' : 'lazy'"
+            alt=""
+          />
         </a>
       </li>
     </ul>
